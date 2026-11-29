@@ -84,6 +84,8 @@ GradePredict-AI/
   requirements.txt
   README.md
   .gitignore
+  config.example.toml
+
 ```
 
 Local-only history is preserved, not deleted: backups/, comparisons/, the old
